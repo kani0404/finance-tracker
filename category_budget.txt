@@ -1,0 +1,9 @@
+Food:1000.0
+Travel:600.0
+Shopping:800.0
+Bills:800.0
+Entertainment:200.0
+Health:400.0
+Education:80.0
+Groceries:80.0
+Others:40.0
